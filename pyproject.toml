@@ -7,7 +7,7 @@ version_toml = [
     "pyproject.toml:project.version",
 ]
 branch = "main"
-build_command = "pip install build && python -m build"
+build_command = ""
 
 [tool.semantic_release.branches.main]
 match = "main"
